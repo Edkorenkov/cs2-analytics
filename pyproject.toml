@@ -1,0 +1,20 @@
+[project]
+name = "cs2-analytics"
+version = "0.1.0"
+requires-python = ">=3.13"
+dependencies = [
+    "awpy>=3.8.0",
+    "duckdb>=2.0.1",
+    "polars>=2.2.0",
+    "pyarrow>=27.0.0",
+]
+
+[dependency-groups]
+dev = [
+    "ipykernel>=7.4.0",
+    "jupyterlab>=4.7.0",
+    "nbconvert>=7.18.0",
+    "pyright>=1.1.414",
+    "pytest>=9.2.0",
+    "ruff>=0.17.8",
+]
