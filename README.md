@@ -1,15 +1,15 @@
 # cs2-analytics
 
-Извлечение структурированных данных из демозаписей Counter-Strike 2.
+Extracts structured data from Counter-Strike 2 demos.
 
-Сейчас идёт этап CS2-001: одна демозапись, от исследования данных до Parquet.
+Current stage: CS2-001, one demo, from data exploration to Parquet.
 
-## Запуск ноутбука
+## Running the notebook
 
-Нужен [uv](https://docs.astral.sh/uv/). Версию Python и зависимости он установит сам.
+You need [uv](https://docs.astral.sh/uv/). It installs Python and the dependencies for you.
 
-1. Распакуйте демозапись Ancient в `data/raw/fut-vs-natus-vincere-m1-ancient.dem` или укажите путь к ней в переменной `CS2_DEMO`. Файлы `.dem` в git не попадают.
-2. Выполните:
+1. Extract the Ancient demo to `data/raw/fut-vs-natus-vincere-m1-ancient.dem`, or set its path in `CS2_DEMO`. Git ignores `.dem` files.
+2. Run:
 
 ```
 uv sync
